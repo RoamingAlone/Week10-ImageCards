@@ -1,16 +1,25 @@
-# React + Vite
+# Week 10 Assignment: Create React components
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+## Total: 4 points
 
-Currently, two official plugins are available:
+Due Date: Submit before 2025-11-17 23:59.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+In this assignment, you are required to improve the React Image Application created in Week 9 assignment. The new look is like this: Demo
 
-## React Compiler
+## Requirements:
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+1. Start a new project named "Week10-ImageCards" and copy all related files from "Week9-ImageCards"
+2. Add a new head section to display global like & dislike (0.25 point)
+3. Add two useState to keep track of global like & dislike respectively. (0.25 point)
+4. Create two functions to update the global like & dislike and pass them as properties to the ImageCard component. (0.75 point)
+5. Extend the ImageCard component (from Week 9) to:
+    * Keep track of like & dislike for this image. (0.25 point)
+    * Keep track of like & dislike globally. (0.25 point)
+    * Allow adding comments through a text field and a button (1.0 point)
+    * Comments are listed with unordered list (0.75 point)
+    * Everything is centered (0.25 point)
+6. Deploy your repo to Github. (0.25 point)
+## Submission
 
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+* Upload a HTML file containing your repository access link to Canvas.
+    * The access link is a website url open to everyone.
